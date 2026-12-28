@@ -1,37 +1,31 @@
-Map_obj71_b:	mappingsTable
-	mappingsTableEntry.w	Map_obj71_b_000E
-	mappingsTableEntry.w	Map_obj71_b_0018
-	mappingsTableEntry.w	Map_obj71_b_0022
-	mappingsTableEntry.w	Map_obj71_b_002C
-	mappingsTableEntry.w	Map_obj71_b_0036
-	mappingsTableEntry.w	Map_obj71_b_0040
-	mappingsTableEntry.w	Map_obj71_b_004A
+Map_9623:
+Map_obj69: mappingsTable
+	mappingsTableEntry.w	Map_9623_0
+	mappingsTableEntry.w	Map_obj69_001A
+	mappingsTableEntry.w	Map_9623_2
+	mappingsTableEntry.w	Map_obj69_004E
 
-Map_obj71_b_000E:	spriteHeader
-	spritePiece	-8, 2, 2, 1, 0, 0, 0, 0, 0
-Map_obj71_b_000E_End
+Map_9623_0:	spriteHeader
+ spritePiece -$20, -$C, 4, 3, 0, 0, 0, 0, 0
+ spritePiece 0, -$C, 4, 3, $C, 0, 0, 0, 0
+Map_9623_0_End
 
-Map_obj71_b_0018:	spriteHeader
-	spritePiece	-8, 0, 2, 1, 0, 0, 0, 0, 0
-Map_obj71_b_0018_End
+Map_obj69_001A:	spriteHeader
+ spritePiece -$20, -$C, 3, 3, 3, 0, 0, 0, 0
+ spritePiece -8, -$C, 4, 3, $C, 0, 0, 0, 0
+ spritePiece $18, -$C, 1, 3, 9, 1, 0, 0, 0
+Map_obj69_001A_End
 
-Map_obj71_b_0022:	spriteHeader
-	spritePiece	-8, -2, 2, 1, 0, 0, 0, 0, 0
-Map_obj71_b_0022_End
+Map_9623_2:	spriteHeader
+ spritePiece -$20, -$C, 2, 3, $24, 0, 0, 0, 0
+ spritePiece -$10, -$C, 4, 3, $2A, 0, 0, 0, 0
+ spritePiece $10, -$C, 2, 3, $18, 0, 0, 0, 0
+Map_9623_2_End
 
-Map_obj71_b_002C:	spriteHeader
-	spritePiece	-8, -4, 2, 1, 0, 0, 0, 0, 0
-Map_obj71_b_002C_End
-
-Map_obj71_b_0036:	spriteHeader
-	spritePiece	-$C, -4, 3, 1, 2, 0, 0, 0, 0
-Map_obj71_b_0036_End
-
-Map_obj71_b_0040:	spriteHeader
-	spritePiece	-$10, -4, 4, 1, 5, 0, 0, 0, 0
-Map_obj71_b_0040_End
-
-Map_obj71_b_004A:	spriteHeader
-Map_obj71_b_004A_End
+Map_obj69_004E:	spriteHeader
+ spritePiece -$20, -$C, 1, 3, $27, 0, 0, 0, 0
+ spritePiece -$18, -$C, 4, 3, $18, 0, 0, 0, 0
+ spritePiece 8, -$C, 3, 3, $2D, 1, 0, 0, 0
+Map_obj69_004E_End
 
 	even

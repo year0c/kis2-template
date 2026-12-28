@@ -1,21 +1,21 @@
-Map_objB4:	mappingsTable
-	mappingsTableEntry.w	Map_objB4_0006
-	mappingsTableEntry.w	Map_objB4_0018
-	mappingsTableEntry.w	Map_objB4_002A
+Map_1747:
+Map_objAC: mappingsTable
+	mappingsTableEntry.w	Map_1747_0
+	mappingsTableEntry.w	Map_1747_1
 
-Map_objB4_0006:	spriteHeader
-	spritePiece	-4, -$40, 1, 4, 0, 0, 0, 0, 0
-	spritePiece	-4, -$20, 1, 4, 0, 0, 1, 0, 0
-Map_objB4_0006_End
+Map_1747_0:	spriteHeader
+ spritePiece -$24, -$C, 4, 2, 0, 0, 0, 0, 1
+ spritePiece $C, -$14, 2, 1, 8, 0, 0, 0, 1
+ spritePiece -4, -$C, 4, 2, $A, 0, 0, 0, 1
+ spritePiece -4, 4, 3, 1, $12, 0, 0, 0, 1
+Map_1747_0_End
 
-Map_objB4_0018:	spriteHeader
-	spritePiece	-4, -$20, 1, 4, 0, 0, 0, 0, 0
-	spritePiece	-4, 0, 1, 4, 0, 0, 1, 0, 0
-Map_objB4_0018_End
-
-Map_objB4_002A:	spriteHeader
-	spritePiece	-4, 0, 1, 4, 0, 0, 0, 0, 0
-	spritePiece	-4, $20, 1, 4, 0, 0, 1, 0, 0
-Map_objB4_002A_End
+Map_1747_1:	spriteHeader
+ spritePiece -$24, -$C, 4, 2, 0, 0, 0, 0, 1
+ spritePiece $C, -$14, 2, 1, 8, 0, 0, 0, 1
+ spritePiece -4, -$C, 4, 2, $A, 0, 0, 0, 1
+ spritePiece $C, 4, 3, 1, $15, 0, 0, 0, 1
+ spritePiece $1C, $C, 1, 1, $18, 0, 0, 0, 1
+Map_1747_1_End
 
 	even

@@ -1,50 +1,22 @@
-Map_obj3F_a:	mappingsTable
-	mappingsTableEntry.w	Map_obj3F_a_0016
-	mappingsTableEntry.w	Map_obj3F_a_0030
-	mappingsTableEntry.w	Map_obj3F_a_004A
-	mappingsTableEntry.w	Map_obj3F_a_0064
-	mappingsTableEntry.w	Map_obj3F_a_007E
-	mappingsTableEntry.w	Map_obj3F_a_0098
-	mappingsTableEntry.w	Map_obj3F_a_007E
-	mappingsTableEntry.w	Map_obj3F_a_0064
-	mappingsTableEntry.w	Map_obj3F_a_004A
-	mappingsTableEntry.w	Map_obj3F_a_0030
-	mappingsTableEntry.w	Map_obj3F_a_0016
+Map_a283:
+Map_obj15_a: mappingsTable
+	mappingsTableEntry.w	Map_a283_0
+	mappingsTableEntry.w	Map_obj15_a_002A
+	mappingsTableEntry.w	Map_obj15_a_002A
+	mappingsTableEntry.w	Map_a283_3
 
-Map_obj3F_a_0016:	spriteHeader
-	spritePiece	-$C, -$D, 1, 3, 0, 0, 0, 0, 0
-	spritePiece	-4, -$10, 2, 2, 7, 0, 0, 0, 0
-	spritePiece	-4, 0, 2, 2, 7, 0, 1, 0, 0
-Map_obj3F_a_0016_End
+Map_a283_0:	spriteHeader
+ spritePiece -$20, -$10, 4, 2, 4, 0, 0, 1, 0
+ spritePiece 0, -$10, 4, 2, $C, 0, 0, 1, 0
+ spritePiece -$20, 0, 4, 2, $14, 0, 0, 1, 0
+ spritePiece 0, 0, 4, 2, $14, 1, 0, 1, 0
+Map_a283_0_End
 
-Map_obj3F_a_0030:	spriteHeader
-	spritePiece	-$C, -$B, 1, 3, 0, 0, 1, 0, 0
-	spritePiece	-4, -$10, 2, 2, 7, 0, 0, 0, 0
-	spritePiece	-4, 0, 2, 2, 7, 0, 1, 0, 0
-Map_obj3F_a_0030_End
+Map_obj15_a_002A:	spriteHeader
+ spritePiece -8, -8, 2, 2, 0, 0, 0, 0, 0
+Map_obj15_a_002A_End
 
-Map_obj3F_a_004A:	spriteHeader
-	spritePiece	-$C, -$10, 1, 4, 3, 0, 0, 0, 0
-	spritePiece	-4, -$10, 2, 2, 7, 0, 0, 0, 0
-	spritePiece	-4, 0, 2, 2, 7, 0, 1, 0, 0
-Map_obj3F_a_004A_End
-
-Map_obj3F_a_0064:	spriteHeader
-	spritePiece	-$C, -$D, 1, 3, 0, 0, 0, 0, 0
-	spritePiece	-4, -$10, 2, 2, $B, 0, 0, 0, 0
-	spritePiece	-4, 0, 2, 2, $B, 0, 1, 0, 0
-Map_obj3F_a_0064_End
-
-Map_obj3F_a_007E:	spriteHeader
-	spritePiece	-$C, -$B, 1, 3, 0, 0, 1, 0, 0
-	spritePiece	-4, -$10, 2, 2, $B, 0, 0, 0, 0
-	spritePiece	-4, 0, 2, 2, $B, 0, 1, 0, 0
-Map_obj3F_a_007E_End
-
-Map_obj3F_a_0098:	spriteHeader
-	spritePiece	-$C, -$10, 1, 4, 3, 0, 0, 0, 0
-	spritePiece	-4, -$10, 2, 2, $B, 0, 0, 0, 0
-	spritePiece	-4, 0, 2, 2, $B, 0, 1, 0, 0
-Map_obj3F_a_0098_End
+Map_a283_3:	spriteHeader
+Map_a283_3_End
 
 	even

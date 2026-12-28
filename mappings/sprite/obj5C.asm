@@ -1,17 +1,21 @@
-Map_obj5C:	mappingsTable
-	mappingsTableEntry.w	Map_obj5C_0004
-	mappingsTableEntry.w	Map_obj5C_001E
+Map_b223:
+Map_objAC: mappingsTable
+	mappingsTableEntry.w	Map_b223_0
+	mappingsTableEntry.w	Map_b223_1
 
-Map_obj5C_0004:	spriteHeader
-	spritePiece	-$C, -$10, 2, 2, 0, 0, 0, 0, 0
-	spritePiece	4, -$10, 1, 2, 4, 0, 0, 0, 0
-	spritePiece	-$C, 0, 3, 2, $A, 0, 0, 0, 0
-Map_obj5C_0004_End
+Map_b223_0:	spriteHeader
+ spritePiece -$24, -$C, 4, 2, 0, 0, 0, 0, 1
+ spritePiece $C, -$14, 2, 1, 8, 0, 0, 0, 1
+ spritePiece -4, -$C, 4, 2, $A, 0, 0, 0, 1
+ spritePiece -4, 4, 3, 1, $12, 0, 0, 0, 1
+Map_b223_0_End
 
-Map_obj5C_001E:	spriteHeader
-	spritePiece	-$C, -$10, 2, 2, 0, 0, 0, 0, 0
-	spritePiece	2, -$10, 2, 2, 6, 0, 0, 0, 0
-	spritePiece	-$C, 0, 3, 2, $10, 0, 0, 0, 0
-Map_obj5C_001E_End
+Map_b223_1:	spriteHeader
+ spritePiece -$24, -$C, 4, 2, 0, 0, 0, 0, 1
+ spritePiece $C, -$14, 2, 1, 8, 0, 0, 0, 1
+ spritePiece -4, -$C, 4, 2, $A, 0, 0, 0, 1
+ spritePiece $C, 4, 3, 1, $15, 0, 0, 0, 1
+ spritePiece $1C, $C, 1, 1, $18, 0, 0, 0, 1
+Map_b223_1_End
 
 	even

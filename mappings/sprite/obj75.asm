@@ -1,20 +1,22 @@
-Map_obj75:	mappingsTable
-	mappingsTableEntry.w	Map_obj75_0006
-	mappingsTableEntry.w	Map_obj75_0018
-	mappingsTableEntry.w	Map_obj75_0022
+Map_7b27:
+Map_obj1F_c: mappingsTable
+	mappingsTableEntry.w	Map_7b27_0
+	mappingsTableEntry.w	Map_7b27_1
 
-Map_obj75_0006:	spriteHeader
-	spritePiece	-$10, -$10, 4, 2, $7A, 0, 0, 0, 0
-	spritePiece	-$10, 0, 4, 2, $7A, 1, 1, 0, 0
-Map_obj75_0006_End
+Map_7b27_0:	spriteHeader
+ spritePiece -$20, -$10, 4, 2, 0, 0, 0, 0, 0
+ spritePiece 0, -$10, 4, 2, 0, 1, 0, 0, 0
+ spritePiece -$10, 0, 3, 2, 8, 0, 0, 0, 0
+ spritePiece 8, 0, 3, 4, $E, 0, 0, 0, 0
+Map_7b27_0_End
 
-Map_obj75_0018:	spriteHeader
-	spritePiece	-8, -8, 2, 2, $66, 0, 0, 2, 0
-Map_obj75_0018_End
-
-Map_obj75_0022:	spriteHeader
-	spritePiece	-$10, -$10, 2, 4, $40, 0, 0, 2, 0
-	spritePiece	0, -$10, 2, 4, $40, 1, 0, 2, 0
-Map_obj75_0022_End
+Map_7b27_1:	spriteHeader
+ spritePiece -$20, -$10, 2, 2, 0, 0, 0, 0, 0
+ spritePiece -$10, -$10, 2, 2, 4, 0, 0, 0, 0
+ spritePiece 0, -$10, 2, 2, 4, 1, 0, 0, 0
+ spritePiece $10, -$10, 2, 2, 0, 1, 0, 0, 0
+ spritePiece -$10, 0, 3, 2, 8, 0, 0, 0, 0
+ spritePiece 8, 0, 3, 4, $E, 0, 0, 0, 0
+Map_7b27_1_End
 
 	even

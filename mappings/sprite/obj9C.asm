@@ -1,57 +1,22 @@
-Map_obj9C:	mappingsTable
-	mappingsTableEntry.w	Map_obj9C_0014
-	mappingsTableEntry.w	Map_obj9C_002E
-	mappingsTableEntry.w	Map_obj9C_0048
-	mappingsTableEntry.w	Map_obj9C_0052
-	mappingsTableEntry.w	Map_obj9C_005C
-	mappingsTableEntry.w	Map_obj9C_0066
-	mappingsTableEntry.w	Map_obj9C_0070
-	mappingsTableEntry.w	Map_obj9C_007A
-	mappingsTableEntry.w	Map_obj9C_0084
-	mappingsTableEntry.w	Map_obj9C_008E
+Map_904b:
+Map_obj15_a: mappingsTable
+	mappingsTableEntry.w	Map_904b_0
+	mappingsTableEntry.w	Map_obj15_a_002A
+	mappingsTableEntry.w	Map_obj15_a_002A
+	mappingsTableEntry.w	Map_904b_3
 
-Map_obj9C_0014:	spriteHeader
-	spritePiece	-$1C, -$10, 3, 2, 0, 0, 0, 1, 1
-	spritePiece	-4, -$10, 4, 4, 6, 0, 0, 1, 1
-	spritePiece	-$1C, 0, 3, 2, $16, 0, 0, 1, 1
-Map_obj9C_0014_End
+Map_904b_0:	spriteHeader
+ spritePiece -$20, -$10, 4, 2, 4, 0, 0, 1, 0
+ spritePiece 0, -$10, 4, 2, $C, 0, 0, 1, 0
+ spritePiece -$20, 0, 4, 2, $14, 0, 0, 1, 0
+ spritePiece 0, 0, 4, 2, $14, 1, 0, 1, 0
+Map_904b_0_End
 
-Map_obj9C_002E:	spriteHeader
-	spritePiece	-$1C, -$10, 3, 2, 0, 0, 0, 1, 1
-	spritePiece	-$1C, 0, 3, 2, $1C, 0, 0, 1, 1
-	spritePiece	-4, -$10, 4, 4, 6, 0, 0, 1, 1
-Map_obj9C_002E_End
+Map_obj15_a_002A:	spriteHeader
+ spritePiece -8, -8, 2, 2, 0, 0, 0, 0, 0
+Map_obj15_a_002A_End
 
-Map_obj9C_0048:	spriteHeader
-	spritePiece	-$C, -$C, 3, 3, $22, 0, 0, 1, 1
-Map_obj9C_0048_End
-
-Map_obj9C_0052:	spriteHeader
-	spritePiece	-$C, -$C, 3, 3, $2B, 0, 0, 1, 1
-Map_obj9C_0052_End
-
-Map_obj9C_005C:	spriteHeader
-	spritePiece	-4, -4, 1, 1, $34, 0, 0, 0, 1
-Map_obj9C_005C_End
-
-Map_obj9C_0066:	spriteHeader
-	spritePiece	-4, -4, 1, 1, $35, 0, 0, 0, 1
-Map_obj9C_0066_End
-
-Map_obj9C_0070:	spriteHeader
-	spritePiece	$1C, 6, 2, 1, $36, 0, 0, 0, 1
-Map_obj9C_0070_End
-
-Map_obj9C_007A:	spriteHeader
-	spritePiece	$1C, 6, 1, 1, $38, 0, 0, 0, 1
-Map_obj9C_007A_End
-
-Map_obj9C_0084:	spriteHeader
-	spritePiece	$1B, -5, 2, 1, $36, 0, 0, 0, 1
-Map_obj9C_0084_End
-
-Map_obj9C_008E:	spriteHeader
-	spritePiece	$1B, -5, 1, 1, $38, 0, 0, 0, 1
-Map_obj9C_008E_End
+Map_904b_3:	spriteHeader
+Map_904b_3_End
 
 	even

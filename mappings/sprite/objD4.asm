@@ -1,11 +1,18 @@
-Map_objD4:	mappingsTable
-	mappingsTableEntry.w	Map_objD4_0002
+Map_08b5:
+Map_obj44: mappingsTable
+	mappingsTableEntry.w	Map_08b5_0
+	mappingsTableEntry.w	Map_08b5_1
 
-Map_objD4_0002:	spriteHeader
-	spritePiece	-$20, -$20, 4, 4, 0, 0, 0, 0, 0
-	spritePiece	0, -$20, 4, 4, 0, 1, 0, 0, 0
-	spritePiece	-$20, 0, 4, 4, 0, 0, 1, 0, 0
-	spritePiece	0, 0, 4, 4, 0, 1, 1, 0, 0
-Map_objD4_0002_End
+Map_08b5_0:	spriteHeader
+ spritePiece -$10, -$10, 2, 4, 0, 0, 0, 0, 0
+ spritePiece 0, -$10, 2, 4, 0, 1, 0, 0, 0
+Map_08b5_0_End
+
+Map_08b5_1:	spriteHeader
+ spritePiece -$18, -$14, 3, 4, 8, 0, 0, 0, 0
+ spritePiece 0, -$14, 3, 4, 8, 1, 0, 0, 0
+ spritePiece -$10, $C, 2, 2, $14, 0, 0, 0, 0
+ spritePiece 0, $C, 2, 2, $14, 1, 0, 0, 0
+Map_08b5_1_End
 
 	even

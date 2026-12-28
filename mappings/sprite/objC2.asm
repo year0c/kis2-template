@@ -1,9 +1,21 @@
-Map_objC2:	mappingsTable
-	mappingsTableEntry.w	Map_objC2_0002
+Map_7974:
+Map_objAC: mappingsTable
+	mappingsTableEntry.w	Map_7974_0
+	mappingsTableEntry.w	Map_7974_1
 
-Map_objC2_0002:	spriteHeader
-	spritePiece	-$10, -8, 2, 2, 0, 0, 0, 0, 0
-	spritePiece	0, -8, 2, 2, 0, 1, 0, 0, 0
-Map_objC2_0002_End
+Map_7974_0:	spriteHeader
+ spritePiece -$24, -$C, 4, 2, 0, 0, 0, 0, 1
+ spritePiece $C, -$14, 2, 1, 8, 0, 0, 0, 1
+ spritePiece -4, -$C, 4, 2, $A, 0, 0, 0, 1
+ spritePiece -4, 4, 3, 1, $12, 0, 0, 0, 1
+Map_7974_0_End
+
+Map_7974_1:	spriteHeader
+ spritePiece -$24, -$C, 4, 2, 0, 0, 0, 0, 1
+ spritePiece $C, -$14, 2, 1, 8, 0, 0, 0, 1
+ spritePiece -4, -$C, 4, 2, $A, 0, 0, 0, 1
+ spritePiece $C, 4, 3, 1, $15, 0, 0, 0, 1
+ spritePiece $1C, $C, 1, 1, $18, 0, 0, 0, 1
+Map_7974_1_End
 
 	even

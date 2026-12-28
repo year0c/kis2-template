@@ -1,13 +1,22 @@
-Map_obj43:	mappingsTable
-	mappingsTableEntry.w	Map_obj43_0002
+Map_837c:
+Map_obj15_a: mappingsTable
+	mappingsTableEntry.w	Map_837c_0
+	mappingsTableEntry.w	Map_obj15_a_002A
+	mappingsTableEntry.w	Map_obj15_a_002A
+	mappingsTableEntry.w	Map_837c_3
 
-Map_obj43_0002:	spriteHeader
-	spritePiece	-$18, -$20, 2, 2, 0, 0, 0, 0, 0
-	spritePiece	-8, -$28, 4, 4, 4, 0, 0, 0, 0
-	spritePiece	-$18, -8, 3, 2, $14, 0, 0, 0, 0
-	spritePiece	0, -8, 3, 2, $1A, 0, 0, 0, 0
-	spritePiece	-$18, $10, 2, 2, 0, 0, 1, 0, 0
-	spritePiece	-8, 8, 4, 4, 4, 0, 1, 0, 0
-Map_obj43_0002_End
+Map_837c_0:	spriteHeader
+ spritePiece -$20, -$10, 4, 2, 4, 0, 0, 1, 0
+ spritePiece 0, -$10, 4, 2, $C, 0, 0, 1, 0
+ spritePiece -$20, 0, 4, 2, $14, 0, 0, 1, 0
+ spritePiece 0, 0, 4, 2, $14, 1, 0, 1, 0
+Map_837c_0_End
+
+Map_obj15_a_002A:	spriteHeader
+ spritePiece -8, -8, 2, 2, 0, 0, 0, 0, 0
+Map_obj15_a_002A_End
+
+Map_837c_3:	spriteHeader
+Map_837c_3_End
 
 	even
